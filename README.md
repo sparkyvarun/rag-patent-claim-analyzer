@@ -124,6 +124,3 @@ MIT
 
 ---
 
-## Example Screenshots
-
-Add your own screenshots to the `docs/` folder and update the links above.
