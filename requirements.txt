@@ -1,0 +1,7 @@
+
+Flask
+sentence-transformers
+pypdf
+requests
+numpy
+glob2

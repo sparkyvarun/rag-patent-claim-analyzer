@@ -117,10 +117,4 @@ MIT
 
 ---
 
-## Credits
-- [Ollama](https://ollama.com/)
-- [Sentence Transformers](https://www.sbert.net/)
-- [PyPDF](https://pypdf.readthedocs.io/)
-
----
 
