@@ -4,7 +4,7 @@ A Retrieval-Augmented Generation (RAG) web app for analyzing patent claims again
 
 ---
 
-![UI Screenshot](docs/screenshot-ui.png)
+![UI Screenshot](docs/screenshot-ui.png.png)
 
 ---
 
@@ -19,7 +19,7 @@ A Retrieval-Augmented Generation (RAG) web app for analyzing patent claims again
 ## Demo
 
 ![Results Screenshot (Multiple Results)](docs/screenshot-results.png%20(2).png)
-![Results Screenshot (Single Result)](docs/screenshot-results.png)
+![Results Screenshot (Single Result)](docs/screenshot-results.png.png)
 
 ---
 
@@ -75,13 +75,13 @@ python app.py
 ## Screenshots
 
 ### Main UI
-![Main UI](docs/screenshot-ui.png)
+![Main UI](docs/screenshot-ui.png.png)
 
 ### Results Table (Multiple Results)
 ![Results Table (Multiple Results)](docs/screenshot-results.png%20(2).png)
 
 ### Results Table (Single Result)
-![Results Table (Single Result)](docs/screenshot-results.png)
+![Results Table (Single Result)](docs/screenshot-results.png.png)
 
 ---
 
