@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patent Claim RAG Search</title>
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Patent Claim RAG Search</h1>
+        <form method="post">
+            <label for="claim">Enter patent claim:</label>
+            <textarea name="claim" id="claim"
+                placeholder="Paste or type your patent claim here...">{{ claim }}</textarea>
+            <button type="submit">Search</button>
+        </form>
+
+        {% if keywords %}
+        <div class="keywords-box">
+            <h2>Identified Keywords</h2>
+            <div class="keywords-list">
+                {% for kw in keywords %}
+                <span class="keyword">{{ kw }}</span>
+                {% endfor %}
+            </div>
+        </div>
+        {% endif %}
+
+        {% if results %}
+        <h2>Results</h2>
+        {% for result in results %}
+        <div class="result">
+            <div class="filename">File: {{ result.entry.file }}</div>
+            <div class="score">Score: {{ "%.2f"|format(result.sim) }}</div>
+            <pre>{{ result.entry.chunk }}</pre>
+            <div class="reason"><strong>Reason:</strong> {{ result.reason }}</div>
+        </div>
+        {% endfor %}
+        {% endif %}
+    </div>
+</body>
+
+</html>
